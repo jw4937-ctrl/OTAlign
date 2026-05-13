@@ -1,0 +1,8 @@
+*.h5ad
+*.zip
+*.pt
+*.pth
+*.ckpt
+data/
+outputs/
+checkpoints/
